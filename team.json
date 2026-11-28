@@ -1,0 +1,56 @@
+[
+  {
+    "species": "garchomp",
+    "moves": [
+      "dragon-claw",
+      "earthquake",
+      "stone-edge",
+      "fire-fang"
+    ]
+  },
+  {
+    "species": "pichu",
+    "moves": [
+      "volt-tackle",
+      "iron-tail",
+      "signal-beam",
+      "headbutt"
+    ]
+  },
+  {
+    "species": "barboach",
+    "moves": [
+      "take-down",
+      "earthquake",
+      "ice-beam",
+      "spark"
+    ]
+  },
+  {
+    "species": "staraptor",
+    "moves": [
+      "brave-bird",
+      "u-turn",
+      "steel-wing",
+      "quick-attack"
+    ]
+  },
+  {
+    "species": "slaking",
+    "moves": [
+      "earthquake",
+      "strength",
+      "ice-punch",
+      "shadow-claw"
+    ]
+  },
+  {
+    "species": "magnemite",
+    "moves": [
+      "flash-cannon",
+      "signal-beam",
+      "thunderbolt",
+      "secret-power"
+    ]
+  }
+]
